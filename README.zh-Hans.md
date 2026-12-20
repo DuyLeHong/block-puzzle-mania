@@ -4,7 +4,7 @@
 <p align="center"><b>木块消除益智游戏，每日挑战</b></p>
 
 <p align="center">
-<a href="https://apps.apple.com/cn/app/id1238643290"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/zh-cn?size=250x83" height="56" alt="在 App Store 下载"></a>
+<a href="https://apps.apple.com/cn/app/id1238643290"><img src="images/badge-zh-Hans.svg" height="56" alt="在 App Store 下载"></a>
 </p>
 
 <p align="center">🌐 <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b> · <a href="README.vi.md">Tiếng Việt</a></p>
@@ -54,7 +54,7 @@ Block Puzzle Mania 依靠广告运营。没有 App 内购买，也没有付费�
 
 支持 11 种语言。
 
-<p align="center"><a href="https://apps.apple.com/cn/app/id1238643290"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/zh-cn?size=250x83" height="56" alt="在 App Store 下载"></a></p>
+<p align="center"><a href="https://apps.apple.com/cn/app/id1238643290"><img src="images/badge-zh-Hans.svg" height="56" alt="在 App Store 下载"></a></p>
 
 ## 链接
 

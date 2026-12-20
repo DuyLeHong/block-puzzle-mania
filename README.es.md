@@ -4,7 +4,7 @@
 <p align="center"><b>Puzle de bloques de madera</b></p>
 
 <p align="center">
-<a href="https://apps.apple.com/es/app/id1238643290"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/es-es?size=250x83" height="56" alt="Descargar en el App Store"></a>
+<a href="https://apps.apple.com/es/app/id1238643290"><img src="images/badge-es.svg" height="56" alt="Descargar en el App Store"></a>
 </p>
 
 <p align="center">🌐 <a href="README.md">English</a> · <b>Español</b> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-Hans.md">简体中文</a> · <a href="README.vi.md">Tiếng Việt</a></p>
@@ -54,7 +54,7 @@ Block Puzzle Mania se financia con anuncios. No hay compras dentro de la app ni 
 
 Disponible en 11 idiomas.
 
-<p align="center"><a href="https://apps.apple.com/es/app/id1238643290"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/es-es?size=250x83" height="56" alt="Descargar en el App Store"></a></p>
+<p align="center"><a href="https://apps.apple.com/es/app/id1238643290"><img src="images/badge-es.svg" height="56" alt="Descargar en el App Store"></a></p>
 
 ## Enlaces
 

@@ -4,7 +4,7 @@
 <p align="center"><b>Klassisches Holzblock-Rätsel</b></p>
 
 <p align="center">
-<a href="https://apps.apple.com/de/app/id1238643290"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/de-de?size=250x83" height="56" alt="Laden im App Store"></a>
+<a href="https://apps.apple.com/de/app/id1238643290"><img src="images/badge-de.svg" height="56" alt="Laden im App Store"></a>
 </p>
 
 <p align="center">🌐 <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-Hans.md">简体中文</a> · <a href="README.vi.md">Tiếng Việt</a></p>
@@ -54,7 +54,7 @@ Block Puzzle Mania wird durch Werbung finanziert. Es gibt keine In-App-Käufe un
 
 Verfügbar in 11 Sprachen.
 
-<p align="center"><a href="https://apps.apple.com/de/app/id1238643290"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/de-de?size=250x83" height="56" alt="Laden im App Store"></a></p>
+<p align="center"><a href="https://apps.apple.com/de/app/id1238643290"><img src="images/badge-de.svg" height="56" alt="Laden im App Store"></a></p>
 
 ## Links
 

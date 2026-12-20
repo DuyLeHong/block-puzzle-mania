@@ -4,7 +4,7 @@
 <p align="center"><b>Quebra-cabeça de blocos</b></p>
 
 <p align="center">
-<a href="https://apps.apple.com/br/app/id1238643290"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/pt-br?size=250x83" height="56" alt="Baixar na App Store"></a>
+<a href="https://apps.apple.com/br/app/id1238643290"><img src="images/badge-pt-BR.svg" height="56" alt="Baixar na App Store"></a>
 </p>
 
 <p align="center">🌐 <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português (Brasil)</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-Hans.md">简体中文</a> · <a href="README.vi.md">Tiếng Việt</a></p>
@@ -54,7 +54,7 @@ Block Puzzle Mania é mantido por anúncios. Não há compras no app nem vantage
 
 Disponível em 11 idiomas.
 
-<p align="center"><a href="https://apps.apple.com/br/app/id1238643290"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/pt-br?size=250x83" height="56" alt="Baixar na App Store"></a></p>
+<p align="center"><a href="https://apps.apple.com/br/app/id1238643290"><img src="images/badge-pt-BR.svg" height="56" alt="Baixar na App Store"></a></p>
 
 ## Links
 

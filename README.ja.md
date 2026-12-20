@@ -4,7 +4,7 @@
 <p align="center"><b>木目調の定番ブロックパズルゲーム</b></p>
 
 <p align="center">
-<a href="https://apps.apple.com/jp/app/id1238643290"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/ja-jp?size=250x83" height="56" alt="App Storeからダウンロード"></a>
+<a href="https://apps.apple.com/jp/app/id1238643290"><img src="images/badge-ja.svg" height="56" alt="App Storeからダウンロード"></a>
 </p>
 
 <p align="center">🌐 <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.ru.md">Русский</a> · <b>日本語</b> · <a href="README.ko.md">한국어</a> · <a href="README.zh-Hans.md">简体中文</a> · <a href="README.vi.md">Tiếng Việt</a></p>
@@ -54,7 +54,7 @@ Block Puzzle Mania は広告で運営されています。アプリ内課金は�
 
 11言語に対応。
 
-<p align="center"><a href="https://apps.apple.com/jp/app/id1238643290"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/ja-jp?size=250x83" height="56" alt="App Storeからダウンロード"></a></p>
+<p align="center"><a href="https://apps.apple.com/jp/app/id1238643290"><img src="images/badge-ja.svg" height="56" alt="App Storeからダウンロード"></a></p>
 
 ## リンク
 
