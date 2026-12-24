@@ -50,7 +50,7 @@ GIAO DIỆN GỌN GÀNG, CỔ ĐIỂN
 • Tiến trình được đồng bộ qua iCloud.
 
 CHƠI CÔNG BẰNG
-Block Puzzle Mania được duy trì bằng quảng cáo. Không có mua hàng trong ứng dụng, không trả tiền để thắng. Quảng cáo không bao giờ che bàn chơi.
+Không có mua hàng trong ứng dụng, không trả tiền để thắng.
 
 Hỗ trợ 11 ngôn ngữ.
 

@@ -50,7 +50,7 @@ VISUAL LIMPO E CLÁSSICO
 • Seu progresso sincroniza com o iCloud.
 
 JOGO LIMPO
-Block Puzzle Mania é mantido por anúncios. Não há compras no app nem vantagens pagas. Os anúncios nunca cobrem o tabuleiro.
+Não há compras no app nem vantagens pagas.
 
 Disponível em 11 idiomas.
 

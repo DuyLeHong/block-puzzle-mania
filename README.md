@@ -50,7 +50,7 @@ A CLEAN, CLASSIC LOOK
 • Your progress syncs with iCloud.
 
 FAIR PLAY
-Block Puzzle Mania is supported by ads. There are no in-app purchases and no pay-to-win. Ads never cover the board.
+There are no in-app purchases and no pay-to-win.
 
 Available in 11 languages.
 

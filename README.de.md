@@ -50,7 +50,7 @@ KLARER, KLASSISCHER LOOK
 • Dein Fortschritt wird über iCloud synchronisiert.
 
 FAIRES SPIEL
-Block Puzzle Mania wird durch Werbung finanziert. Es gibt keine In-App-Käufe und kein Pay-to-win. Werbung verdeckt nie das Brett.
+Es gibt keine In-App-Käufe und kein Pay-to-win.
 
 Verfügbar in 11 Sprachen.
 
