@@ -50,7 +50,7 @@ UNO STILE PULITO E CLASSICO
 • I tuoi progressi si sincronizzano con iCloud.
 
 GIOCO LEALE
-Block Puzzle Mania è sostenuto dalla pubblicità. Nessun acquisto in-app e nessun vantaggio a pagamento. La pubblicità non copre mai la griglia.
+Nessun acquisto in-app e nessun vantaggio a pagamento.
 
 Disponibile in 11 lingue.
 

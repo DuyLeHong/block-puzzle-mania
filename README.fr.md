@@ -50,7 +50,7 @@ UN STYLE SOBRE ET CLASSIQUE
 • Votre progression se synchronise avec iCloud.
 
 JEU ÉQUITABLE
-Block Puzzle Mania est financé par la publicité. Aucun achat intégré, aucun avantage payant. Les publicités ne recouvrent jamais le plateau.
+Aucun achat intégré, aucun avantage payant.
 
 Disponible en 11 langues.
 
